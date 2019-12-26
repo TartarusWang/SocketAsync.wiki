@@ -1,13 +1,11 @@
-```math
-
+$$
 wbn=\sum_{j=0}^M{wbn_j}
-
-```
-
 $$
 
-tnum_i
+$e^{i \pi} + 1 = 0$
 
+$$
+tnum_i
 $$
 
 ```java
